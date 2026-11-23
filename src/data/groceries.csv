@@ -1,0 +1,71 @@
+name,price,category,stock,image
+Milo 3in1 18s,6.2,Beverages,63,milo_3in1.png
+Nescafe Classic 200g,8.9,Beverages,10,Nescafe.png
+Teh Tarik 3in1 15s,5.5,Beverages,14,Teh_Tarik.png
+Lipton Yellow Label Tea 50s,7.2,Beverages,10,Lipton_Teabag.png
+100 Plus Isotonic 325ml,1.8,Beverages,16,100_plus.png
+Coca-Cola 320ml,1.6,Beverages,48,coca_cola.png
+Sprite 320ml,1.6,Beverages,71,Sprite.png
+F&N Sarsi 325ml,1.5,Beverages,21,F and N Sarsi.png
+Dutch Lady Milk 1L,2.95,Beverages,38,DL_Milk_1L.png
+Goodday Chocolate Milk 200ml,1.6,Beverages,19,goodday_chocomilk.png
+Yeo's Chrysanthemum Tea 300ml,1.4,Beverages,45,chrysanthenum_tea.png
+Heaven and Earth Jasmine 500ml,2.2,Beverages,32,HE_Jasmine.png
+Nestea Lemon 500ml,2.3,Beverages,26,Nestea_Lemon.png
+F&N Magnolia Ice Lemon Tea,1.9,Beverages,37,FN_LemonTea.png
+Minute Maid Pulpy Orange 300ml,2.1,Beverages,42,MinuteMaid_Orange.png
+Vitagen Less Sugar 125ml,1.3,Beverages,46,Vitagen.png
+Pokka Green Tea 500ml,2.3,Beverages,21,Pokka_GreenTea.png
+Red Bull 250ml,2.8,Beverages,4,RedBull.png
+Twisties Chicken 60g,1.5,Snacks,30,Twisties_Chicken60g.png
+Jack n Jill Potato Chips,1.8,Snacks,26,jnj_Chips.png
+Mister Potato BBQ 75g,2.3,Snacks,20,MisterPotato_BBQ75g.png
+Julie's Peanut Butter 180g,3.2,Snacks,14,Jule's Peanut Butter 180g.png
+Khong Guan Biscuits 700g,4.5,Snacks,10,KhongGuan_Biscuits.png
+Oreo Original 133g,2.4,Snacks,24,Oreo_133g.png
+Pringles Original 107g,3.9,Snacks,18,Pringles_Original.png
+Kacang Putih Mix 100g,1.2,Snacks,35,KacangPutihMix.png
+Maggi Curry 5s,4.5,Instant Food,40,MaggiCurry.png
+Indomie Mi Goreng 5s,3.8,Instant Food,38,Indomie_Goreng.png
+Nissin Cup Noodles 75g,1.6,Instant Food,45,Nissin_CupNoodles.png
+Canned Tuna Flakes 150g,3.2,Instant Food,25,Canned_TunaFlakes.png
+Ayam Brand Sardines 425g,3.5,Instant Food,89,AyamBrand_Sardines.png
+Campbell Mushroom Soup,2.9,Instant Food,16,Campbell_MushroomSoup.png
+Instant Porridge Cup,2.2,Instant Food,19,Instant_Porridge.png
+Gardenia White Bread,2.2,Daily Essentials,14,Gardenia_White_Bread.png
+Jasmine Rice 5kg,10.0,Daily Essentials,22,JasmineRice.png
+Knife Cooking Oil 2L,8.9,Daily Essentials,18,Knife Cooking Oil 2L.png
+Egg Tray 10s,5.0,Daily Essentials,31,EggTray10s.png
+Sugar 1kg,2.6,Daily Essentials,30,Sugar_1kg.png
+Salt 500g,1.1,Daily Essentials,37,Salt_500g.png
+Soy Sauce 640ml,3.4,Daily Essentials,26,SoySauce.png
+Colgate Toothpaste 175g,4.2,Personal Care,20,ColgateToothpaste175g.png
+Darlie Toothbrush 2s,3.5,Personal Care,24,Darlie Toothbrush.png
+Head & Shoulders 400ml,12.9,Personal Care,11,Head_n_Shoulders_400ml.png
+Lifebuoy Body Wash 950ml,9.5,Personal Care,13,Lifebuoy_body_wash.png
+Dettol Bar Soap 4s,5.6,Personal Care,17,Dettol_Bar_Soap4s.png
+Gillette Razor 3s,7.8,Personal Care,9,Gliette_Razor 3s.png
+Dettol Floor Cleaner 2L,7.9,Household,15,Dettol_Floor_Cleaner 2L.png
+Kleenex Tissue 6s,5.4,Household,22,Kleenex_Tissue_6s.png
+Dishwashing Liquid 900ml,4.3,Household,19,Dishwashing_Liquid_900ml.png
+Trash Bags 30s,3.9,Household,27,Trash_Bag_30s.png
+Laundry Detergent 3kg,13.5,Household,8,Laundry_Detergent 3kg.png
+Sponge Scourer 3s,2.1,Household,31,Sponge_Scourer_3s.png
+Frozen Chicken Whole,6.7,Frozen,15,Frozen_Chicken_Whole.png
+Frozen Prawns 500g,12.8,Frozen,25,Frozen_Prawn.png
+Ice Cream Tub 1L,8.9,Frozen,28,Ice_Cream_Tub.png
+Frozen Nuggets 500g,6.4,Frozen,37,Frozen_Chicken_Nuggets.png
+Frozen Mixed Vegetables 1kg,3.6,Frozen,37,Frozen_Mixed_Vegetables.png
+Frozen Roti Prata 10s,5.2,Frozen,25,Frozen_Roti_Prata_10s.png
+Umbrella,8.5,Others,10,Umbrella.png
+Phone Charger Cable,9.9,Others,8,Phone Charger Cable.png
+Notebook A5,2.8,Others,30,Notebook A5.png
+Ballpoint Pen 3s,2.4,Others,11,BallPoint Pen 3s.png
+Plastic Bag L,0.2,Others,99,Plastic Bag L.png
+Big Ass Chicken,21.0,Frozen,85,images.jpg
+Sour Patch Kids,7.9,Discount Items,115,SourPatch.png
+Alpecin Caffeine Shampoo - Double Effect,16.2,Personal Care,100,
+pork,12.0,Frozen,40,pork.png
+lee,100.0,Snacks,10,
+Carlsberg Can Beer 6x320ml,19.4,Beverages,100,
+Tiger Bottle 633ml,6.2,Beverages,100,
