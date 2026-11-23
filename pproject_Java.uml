@@ -1,0 +1,1185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:java="http://www.eclipse.org/papyrus/JAVA/1" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <uml:Model xmi:id="_ex6QQId1EfG4a5Y3TUBUnQ" name="pproject_Java">
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_e1ehoId1EfG4a5Y3TUBUnQ">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_0zUpQIeGEfGswvPrs11m2Q">
+      <importedPackage xmi:type="uml:Profile" href="pathmap://Papyrus_JAVA_PROFILES/java.profile.uml#_6TYLMN0yEd6P1qtlpBOZyg"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:Association" xmi:id="_TIRBsId3EfG4a5Y3TUBUnQ" memberEnd="_TISP0Yd3EfG4a5Y3TUBUnQ _TIS24od3EfG4a5Y3TUBUnQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_TIRowId3EfG4a5Y3TUBUnQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_TISP0Id3EfG4a5Y3TUBUnQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_TIS24od3EfG4a5Y3TUBUnQ" name="controller" type="_tr8KIId2EfG4a5Y3TUBUnQ" association="_TIRBsId3EfG4a5Y3TUBUnQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_-imIwId3EfG4a5Y3TUBUnQ" name="StaffDashboard">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_n13QUpjJEfG1yMYthsCogg" name="viewmemberscreen" type="_d59B0Ji-EfG1yMYthsCogg" association="_n11bIJjJEfG1yMYthsCogg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pUGI4pjJEfG1yMYthsCogg" name="stafforderscreen" type="_IxJxAIeEEfGdmfFC2bRRQw" association="_pUE6wJjJEfG1yMYthsCogg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_p23ewpjJEfG1yMYthsCogg" name="viewstafforders" type="_dHjUgJi-EfG1yMYthsCogg" association="_p223sJjJEfG1yMYthsCogg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rfx9UpjJEfG1yMYthsCogg" name="regnewmember" type="_evBooJi-EfG1yMYthsCogg" association="_rfwvMJjJEfG1yMYthsCogg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Hj3y0pjNEfGeD7gX9bz2Yw" name="editorder" type="_cety4Ji-EfG1yMYthsCogg" association="_Hj2ksJjNEfGeD7gX9bz2Yw"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZOiWYZjQEfGwG6bGGJAWvA" name="viewmyprofile" type="_cBhgkJi-EfG1yMYthsCogg" association="_ZOghMJjQEfGwG6bGGJAWvA"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_CGkacJi-EfG1yMYthsCogg" name="showHomePanel"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_EM_UYJi-EfG1yMYthsCogg" name="showStaffNewOrders"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_GZ8UIJi-EfG1yMYthsCogg" name="showEditOrder"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_L2rCkJi-EfG1yMYthsCogg" name="showViewStaffOrders"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_L8pHsJi-EfG1yMYthsCogg" name="showViewProfileScreen"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_L-F5MJi-EfG1yMYthsCogg" name="showRegNewMember"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_L_au4Ji-EfG1yMYthsCogg" name="showViewMemberScreen"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_g-CpQId4EfG4a5Y3TUBUnQ" memberEnd="_g-DQUod4EfG4a5Y3TUBUnQ _g-D3Yod4EfG4a5Y3TUBUnQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_g-DQUId4EfG4a5Y3TUBUnQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_g-DQUYd4EfG4a5Y3TUBUnQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_g-D3Yod4EfG4a5Y3TUBUnQ" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_g-CpQId4EfG4a5Y3TUBUnQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_h5pV4Id4EfG4a5Y3TUBUnQ" memberEnd="_h5p88od4EfG4a5Y3TUBUnQ _h5p89Yd4EfG4a5Y3TUBUnQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_h5p88Id4EfG4a5Y3TUBUnQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_h5p88Yd4EfG4a5Y3TUBUnQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_h5p89Yd4EfG4a5Y3TUBUnQ" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_h5pV4Id4EfG4a5Y3TUBUnQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_r-7j0Id4EfG4a5Y3TUBUnQ" memberEnd="_r-8x8od4EfG4a5Y3TUBUnQ _r-9ZAod4EfG4a5Y3TUBUnQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_r-8x8Id4EfG4a5Y3TUBUnQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_r-8x8Yd4EfG4a5Y3TUBUnQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_r-9ZAod4EfG4a5Y3TUBUnQ" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_r-7j0Id4EfG4a5Y3TUBUnQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_FnNnUIgCEfG3oONWbZfMCQ" memberEnd="_FnRRsIgCEfG3oONWbZfMCQ _FnRRs4gCEfG3oONWbZfMCQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_FnPcgIgCEfG3oONWbZfMCQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_FnQDkIgCEfG3oONWbZfMCQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_FnRRs4gCEfG3oONWbZfMCQ" name="orders" type="_vweXQIeCEfGdmfFC2bRRQw" association="_FnNnUIgCEfG3oONWbZfMCQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_SukuUJiZEfGbYvf5sY1HJg" name="Controller">
+      <packagedElement xmi:type="uml:Class" xmi:id="_8LL3YId1EfG4a5Y3TUBUnQ" name="MainFrame">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_-1I8MId1EfG4a5Y3TUBUnQ" name="controller" type="_tr8KIId2EfG4a5Y3TUBUnQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_g-DQUod4EfG4a5Y3TUBUnQ" name="class9" type="_8ierIId3EfG4a5Y3TUBUnQ" association="_g-CpQId4EfG4a5Y3TUBUnQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_g-D3YId4EfG4a5Y3TUBUnQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_g-D3YYd4EfG4a5Y3TUBUnQ" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_h5p88od4EfG4a5Y3TUBUnQ" name="class10" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_h5pV4Id4EfG4a5Y3TUBUnQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_h5p884d4EfG4a5Y3TUBUnQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_h5p89Id4EfG4a5Y3TUBUnQ" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_r-8x8od4EfG4a5Y3TUBUnQ" name="class11" type="_--okgId3EfG4a5Y3TUBUnQ" association="_r-7j0Id4EfG4a5Y3TUBUnQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_r-9ZAId4EfG4a5Y3TUBUnQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_r-9ZAYd4EfG4a5Y3TUBUnQ" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_zf1VwIgCEfG3oONWbZfMCQ" name="CurrentUser">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_0Gcp0IgCEfG3oONWbZfMCQ" name="CurrentRole">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__tebIpjIEfG1yMYthsCogg" name="reguserscreen" type="_8ierIId3EfG4a5Y3TUBUnQ" association="__tcl8JjIEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_AtIhUpjJEfG1yMYthsCogg" name="loginscreen" type="_7a3i0Id3EfG4a5Y3TUBUnQ" association="_AtHTMJjJEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_mFdF0JjNEfGeD7gX9bz2Yw" name="controller" type="_tr8KIId2EfG4a5Y3TUBUnQ" aggregation="shared" association="_mFbQoJjNEfGeD7gX9bz2Yw">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mFdF0ZjNEfGeD7gX9bz2Yw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mFdF0pjNEfGeD7gX9bz2Yw" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_H-NMIpjSEfGwG6bGGJAWvA" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_H-MlEJjSEfGwG6bGGJAWvA"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_UqaZApjSEfGwG6bGGJAWvA" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_UqZx8JjSEfGwG6bGGJAWvA"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_TPB6kIeDEfGdmfFC2bRRQw" name="showLogin"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_a80FoIeDEfGdmfFC2bRRQw" name="showRegScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_dOnJIIeDEfGdmfFC2bRRQw" name="showStaffDashboard"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_dUV9sIeDEfGdmfFC2bRRQw" name="showManagerDashboard"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_ohImQIeDEfGdmfFC2bRRQw" name="main">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_r1_pQIeDEfGdmfFC2bRRQw" name="args []">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_bI9RgIgCEfG3oONWbZfMCQ" name="getController">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_bI9RgYgCEfG3oONWbZfMCQ" type="_tr8KIId2EfG4a5Y3TUBUnQ" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_RU4S4IgDEfG3oONWbZfMCQ" name="refreshFrame"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_tr8KIId2EfG4a5Y3TUBUnQ" name="Controller">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_TISP0Yd3EfG4a5Y3TUBUnQ" name="datastorage" type="_LY7XcId3EfG4a5Y3TUBUnQ" aggregation="shared" association="_TIRBsId3EfG4a5Y3TUBUnQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_ww56gId3EfG4a5Y3TUBUnQ" name="DataStorage" type="_LY7XcId3EfG4a5Y3TUBUnQ"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gf8OoIeREfGCuM9r7P0o-Q" name="verifyUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_sV2ssIeREfGCuM9r7P0o-Q" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_uOIc8IeREfGCuM9r7P0o-Q" name="password">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_wJkO4IeREfGCuM9r7P0o-Q" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_6tJiYIeREfGCuM9r7P0o-Q" name="regUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_6tKwgIeREfGCuM9r7P0o-Q" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_6tKwgYeREfGCuM9r7P0o-Q" name="password">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_6tKwgoeREfGCuM9r7P0o-Q" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_JSKrAIeSEfGCuM9r7P0o-Q" name="saveOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_JSKrAYeSEfGCuM9r7P0o-Q" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_JSKrAoeSEfGCuM9r7P0o-Q" name="cashier">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_-A0lEIf-EfG3oONWbZfMCQ" name="orderltem" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_asLq0IeSEfGCuM9r7P0o-Q" name="updateOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_asLq0YeSEfGCuM9r7P0o-Q" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_m3ETUIeSEfGCuM9r7P0o-Q" name="orderId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_5aI4YIf_EfG3oONWbZfMCQ" name="orderitem" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_oW2rEIeSEfGCuM9r7P0o-Q" name="deleteOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_oW2rEoeSEfGCuM9r7P0o-Q" name="orderId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_xPRLUIeUEfGCuM9r7P0o-Q" name="getAllGroceries">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_3OHIUIeUEfGCuM9r7P0o-Q" type="_0_s1MIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_4h2oIIeUEfGCuM9r7P0o-Q" name="getAllOrders">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_7rpqoIeUEfGCuM9r7P0o-Q" type="_vweXQIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_z_rFsIf9EfG3oONWbZfMCQ" name="storeItem">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_NlUDIIf-EfG3oONWbZfMCQ" name="itemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_OVF6QIf-EfG3oONWbZfMCQ" name="itemPrice">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_QiWcAIf-EfG3oONWbZfMCQ" name="Quantity">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_035HIIf9EfG3oONWbZfMCQ" name="getAllUsers">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_035HIYf9EfG3oONWbZfMCQ" type="_yNHY0IeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_dweDIIf-EfG3oONWbZfMCQ" name="deleteGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_h7TE0If-EfG3oONWbZfMCQ" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XIplkJicEfGbYvf5sY1HJg" name="moveStock">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XIplkZicEfGbYvf5sY1HJg" name="Items" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XIplkpicEfGbYvf5sY1HJg" name="directions">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XMgx4JicEfGbYvf5sY1HJg" name="getStockFor">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XMgx4ZicEfGbYvf5sY1HJg" name="ItemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XMgx4picEfGbYvf5sY1HJg" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XOFfMJicEfGbYvf5sY1HJg" name="FindGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XOFfMZicEfGbYvf5sY1HJg" name="ItemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XOFfMpicEfGbYvf5sY1HJg" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XP3n4JicEfGbYvf5sY1HJg" name="generateMemberID"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XRmGMJicEfGbYvf5sY1HJg" name="getGroceriesByCategory">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_gv3iAJidEfGbYvf5sY1HJg" name="Category">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XTT9cJicEfGbYvf5sY1HJg" name="editGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XTT9cZicEfGbYvf5sY1HJg" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XTT9cpicEfGbYvf5sY1HJg" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XUr2cJicEfGbYvf5sY1HJg" name="regGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XUr2cZicEfGbYvf5sY1HJg" name="stock">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_XUr2cpicEfGbYvf5sY1HJg" name="name">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="__uFjIJicEfGbYvf5sY1HJg" name="price">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Cvk-MJidEfGbYvf5sY1HJg" name="category">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_ETxU0JidEfGbYvf5sY1HJg" name="image">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_lBAcgJicEfGbYvf5sY1HJg" name="changePassword">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_lBAcgZicEfGbYvf5sY1HJg" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_lBAcgpicEfGbYvf5sY1HJg" name="currentPassword">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_lBAcg5icEfGbYvf5sY1HJg" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_V4S7gJidEfGbYvf5sY1HJg" name="getAllCategories">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_V4S7gZidEfGbYvf5sY1HJg" type="_0_s1MIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_yvgXYJidEfGbYvf5sY1HJg" name="saveOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_yvgXYZidEfGbYvf5sY1HJg" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_yvgXYpidEfGbYvf5sY1HJg" name="cashier">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_yvgXY5idEfGbYvf5sY1HJg" name="orderltem" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_24ipUJidEfGbYvf5sY1HJg" name="memberId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_5yLv8JidEfGbYvf5sY1HJg" name="updateOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_5yLv8ZidEfGbYvf5sY1HJg" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_5yLv8pidEfGbYvf5sY1HJg" name="cashier">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_5yLv85idEfGbYvf5sY1HJg" name="orderltem" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_5yLv9JidEfGbYvf5sY1HJg" name="memberId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_luz8sJinEfGY-PEcUFv-Mw" name="editUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_luz8sZinEfGY-PEcUFv-Mw" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_luz8spinEfGY-PEcUFv-Mw" name="password">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_luz8s5inEfGY-PEcUFv-Mw" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_wm6HoJinEfGY-PEcUFv-Mw" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_EKe08JioEfGY-PEcUFv-Mw" name="deleteUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_EKe08ZioEfGY-PEcUFv-Mw" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_EKe08pioEfGY-PEcUFv-Mw" name="password">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_EKe085ioEfGY-PEcUFv-Mw" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_EKe09JioEfGY-PEcUFv-Mw" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_KUY9AJipEfGY-PEcUFv-Mw" name="regMember">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_N8tHgJipEfGY-PEcUFv-Mw" name="name">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_PETowJipEfGY-PEcUFv-Mw" name="phone">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_QbZ-kJipEfGY-PEcUFv-Mw" name="email">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_RvrC0JipEfGY-PEcUFv-Mw" name="dob">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_U8zGIJipEfGY-PEcUFv-Mw" name="address">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_WAD58JipEfGY-PEcUFv-Mw" name="store">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_aW-24JipEfGY-PEcUFv-Mw" name="getAllMembers"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_hgpBMJipEfGY-PEcUFv-Mw" name="AddPoints">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_pkh_IJipEfGY-PEcUFv-Mw" name="MemberID">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_sWABMJipEfGY-PEcUFv-Mw" name="PointsEarned">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_jKpE4JipEfGY-PEcUFv-Mw" name="getMember">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_l8kZ8JipEfGY-PEcUFv-Mw" name="memberId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_vt2GwJipEfGY-PEcUFv-Mw" name="redeemPoints">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_vt2GwZipEfGY-PEcUFv-Mw" name="MemberID">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_vt2GwpipEfGY-PEcUFv-Mw" name="PointsSpend">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_g4--kJiZEfGbYvf5sY1HJg" name="model">
+      <packagedElement xmi:type="uml:Class" xmi:id="_LY7XcId3EfG4a5Y3TUBUnQ" name="DataStorage">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_3XkRMIeSEfGCuM9r7P0o-Q" name="storeUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_julC8IeTEfGCuM9r7P0o-Q" name="user" type="_yNHY0IeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_mCJBAIeTEfGCuM9r7P0o-Q" name="getUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_mCJBAYeTEfGCuM9r7P0o-Q" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_DghKkIeUEfGCuM9r7P0o-Q" name="storeOrder" visibility="public">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_DghKkYeUEfGCuM9r7P0o-Q" name="order" type="_vweXQIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Irid8IeUEfGCuM9r7P0o-Q" name="getOrder" visibility="public">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Irid8YeUEfGCuM9r7P0o-Q" name="orderId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_2VVOIIgAEfG3oONWbZfMCQ" type="_vweXQIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_SPrtsIeUEfGCuM9r7P0o-Q" name="updateOrder" visibility="public">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_SPrtsYeUEfGCuM9r7P0o-Q" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_SPrtsoeUEfGCuM9r7P0o-Q" name="orderId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_7YbUkIgAEfG3oONWbZfMCQ" name="item" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ot2JMIeVEfGCuM9r7P0o-Q" name="getAllGroceries">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Ot2JMYeVEfGCuM9r7P0o-Q" type="_0_s1MIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_P2TmEIeVEfGCuM9r7P0o-Q" name="getAllOrders">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_P2TmEYeVEfGCuM9r7P0o-Q" type="_vweXQIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Y2yFcIgAEfG3oONWbZfMCQ" name="getAllUsers">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Y2yFcYgAEfG3oONWbZfMCQ" type="_yNHY0IeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gaGs8IgAEfG3oONWbZfMCQ" name="addItem">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_mZp0kIgAEfG3oONWbZfMCQ" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_royy8IgAEfG3oONWbZfMCQ" name="deleteItem">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_royy8YgAEfG3oONWbZfMCQ" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_tVeXMIgAEfG3oONWbZfMCQ" name="editItem">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_tVeXMYgAEfG3oONWbZfMCQ" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_tVeXMogAEfG3oONWbZfMCQ" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_BRojoIgBEfG3oONWbZfMCQ" name="deleteOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_BRojoYgBEfG3oONWbZfMCQ" name="orderId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Lw0fUIgBEfG3oONWbZfMCQ" name="saveUsersToFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_RR0CsIgBEfG3oONWbZfMCQ" name="loadUsersFromFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Dkl0cJi6EfG1yMYthsCogg" name="getMembers" visibility="public">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Dkl0cZi6EfG1yMYthsCogg" name="memberId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Dkl0cpi6EfG1yMYthsCogg" type="_c-T1wJi6EfG1yMYthsCogg" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_1SrjIJi7EfG1yMYthsCogg" name="updateOrder">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_1SrjIZi7EfG1yMYthsCogg" name="total">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_1SrjIpi7EfG1yMYthsCogg" name="cashier">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_1SrjI5i7EfG1yMYthsCogg" name="orderltem" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_1SrjJJi7EfG1yMYthsCogg" name="memberId">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_7xk5MJi7EfG1yMYthsCogg" name="editGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_7xk5MZi7EfG1yMYthsCogg" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_7xk5Mpi7EfG1yMYthsCogg" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_-qPIYJi7EfG1yMYthsCogg" name="deleteGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_-qPIYZi7EfG1yMYthsCogg" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_AevL4Ji8EfG1yMYthsCogg" name="deleteUser">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_AevL4Zi8EfG1yMYthsCogg" name="index">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_AevL4pi8EfG1yMYthsCogg" name="password">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_AevL45i8EfG1yMYthsCogg" name="roletype">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_AevL5Ji8EfG1yMYthsCogg" name="username">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Js92AJi8EfG1yMYthsCogg" name="saveOrderstoFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_MWutkJi8EfG1yMYthsCogg" name="saveMembersToFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_OR0hQJi8EfG1yMYthsCogg" name="saveGroceriesToFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_RlFBwJi8EfG1yMYthsCogg" name="loadOrdersFromFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_VULJsJi8EfG1yMYthsCogg" name="loadMembersFromFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XRyF4Ji8EfG1yMYthsCogg" name="loadGroceriesFromFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_77o-sJi8EfG1yMYthsCogg" name="getAllMembers">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_77o-sZi8EfG1yMYthsCogg" type="_0_s1MIeCEfGdmfFC2bRRQw" direction="return"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ea64IJi9EfG1yMYthsCogg" name="storeGrocery">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Ea64Ipi9EfG1yMYthsCogg" name="grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ke0UQJi9EfG1yMYthsCogg" name="storeMember" visibility="public">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Ke0UQZi9EfG1yMYthsCogg" name="members" type="_c-T1wJi6EfG1yMYthsCogg"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Ke0UQpi9EfG1yMYthsCogg" type="_c-T1wJi6EfG1yMYthsCogg" direction="return"/>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_CtRGEIf_EfG3oONWbZfMCQ" name="OrderItem">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_CtRGEYf_EfG3oONWbZfMCQ" name="itemId" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_CtRGEof_EfG3oONWbZfMCQ" name="itemName" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_CtRGE4f_EfG3oONWbZfMCQ" name="ItemPrice" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_CtRGFIf_EfG3oONWbZfMCQ" name="Quantity" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_5gqFMIgBEfG3oONWbZfMCQ" name="itemName" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_8clq0IgBEfG3oONWbZfMCQ" name="qty" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__QShgIgBEfG3oONWbZfMCQ" name="price" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_QaCQsIgCEfG3oONWbZfMCQ" name="getSubtotal">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_VfxbcIgCEfG3oONWbZfMCQ" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+          </ownedParameter>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_yNHY0IeCEfGdmfFC2bRRQw" name="User">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_6K25MIeHEfGswvPrs11m2Q" name="name" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_-vaCcIeHEfGswvPrs11m2Q" name="pwd" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_RqimAJi7EfG1yMYthsCogg" name="role" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_c-T1wJi6EfG1yMYthsCogg" name="Membership">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_jtuUEJi6EfG1yMYthsCogg" name="MemberID" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_mUrIMJi6EfG1yMYthsCogg" name="phone" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_mgunMJi6EfG1yMYthsCogg" name="email" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_mk4ucJi6EfG1yMYthsCogg" name="dob" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_mmlXkJi6EfG1yMYthsCogg" name="address" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_qX0NgJi6EfG1yMYthsCogg" name="store" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_sardIJi6EfG1yMYthsCogg" name="points" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_vweXQIeCEfGdmfFC2bRRQw" name="Orders">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_UbFzIIeFEfGdmfFC2bRRQw" name="orderId" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_dcMAMIeFEfGdmfFC2bRRQw" name="Cashier" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_e64y0IeFEfGdmfFC2bRRQw" name="time" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_k_wfUIeFEfGdmfFC2bRRQw" name="orderItem" visibility="private" type="_CtRGEIf_EfG3oONWbZfMCQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1WHpwIeFEfGdmfFC2bRRQw" name="Total" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_FnRRsIgCEfG3oONWbZfMCQ" name="orderitem" type="_CtRGEIf_EfG3oONWbZfMCQ" aggregation="composite" association="_FnNnUIgCEfG3oONWbZfMCQ">
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FnRRsogCEfG3oONWbZfMCQ" value="*"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_K-Y3EJi7EfG1yMYthsCogg" name="MemberID" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_0_s1MIeCEfGdmfFC2bRRQw" name="Grocery">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WnLlUIeHEfGswvPrs11m2Q" name="Name" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_agCGMIeHEfGswvPrs11m2Q" name="Price" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_zYkGAIeHEfGswvPrs11m2Q" name="stock" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_8x8mgJi6EfG1yMYthsCogg" name="Category" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__GuFgJi6EfG1yMYthsCogg" name="Image" visibility="private">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedAttribute>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_qo2nQJjHEfG1yMYthsCogg" memberEnd="_qo5DgJjHEfG1yMYthsCogg _qo5qkZjHEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qo4ccJjHEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qo4ccZjHEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_qo5qkZjHEfG1yMYthsCogg" name="loginscreen" type="_7a3i0Id3EfG4a5Y3TUBUnQ" association="_qo2nQJjHEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="__tcl8JjIEfG1yMYthsCogg" memberEnd="__tebIpjIEfG1yMYthsCogg __tfCMpjIEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__tebIJjIEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__tebIZjIEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="__tfCMpjIEfG1yMYthsCogg" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="__tcl8JjIEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_AtHTMJjJEfG1yMYthsCogg" memberEnd="_AtIhUpjJEfG1yMYthsCogg _AtJvcpjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AtIhUJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AtIhUZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_AtJvcpjJEfG1yMYthsCogg" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_AtHTMJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_QpOKkJjJEfG1yMYthsCogg" memberEnd="_QpPYspjJEfG1yMYthsCogg _QpPYtZjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QpPYsJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QpPYsZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_QpPYtZjJEfG1yMYthsCogg" name="loginscreen" type="_7a3i0Id3EfG4a5Y3TUBUnQ" association="_QpOKkJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_n11bIJjJEfG1yMYthsCogg" memberEnd="_n13QUpjJEfG1yMYthsCogg _n133YpjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_n13QUJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_n13QUZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_n133YpjJEfG1yMYthsCogg" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_n11bIJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_pUE6wJjJEfG1yMYthsCogg" memberEnd="_pUGI4pjJEfG1yMYthsCogg _pUGv8pjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_pUGI4JjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_pUGI4ZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_pUGv8pjJEfG1yMYthsCogg" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_pUE6wJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_p223sJjJEfG1yMYthsCogg" memberEnd="_p23ewpjJEfG1yMYthsCogg _p24F0pjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_p23ewJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_p23ewZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_p24F0pjJEfG1yMYthsCogg" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_p223sJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_rfwvMJjJEfG1yMYthsCogg" visibility="package" memberEnd="_rfx9UpjJEfG1yMYthsCogg _rfzLcpjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_rfx9UJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_rfx9UZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_rfzLcpjJEfG1yMYthsCogg" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_rfwvMJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_unRSsJjJEfG1yMYthsCogg" memberEnd="_unSg0pjJEfG1yMYthsCogg _unTH4pjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_unSg0JjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_unSg0ZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_unTH4pjJEfG1yMYthsCogg" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_unRSsJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_vMKvgJjJEfG1yMYthsCogg" memberEnd="_vML9oZjJEfG1yMYthsCogg _vML9pJjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vMLWkJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vML9oJjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_vML9pJjJEfG1yMYthsCogg" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_vMKvgJjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_v8lf0JjJEfG1yMYthsCogg" memberEnd="_v8n8EJjJEfG1yMYthsCogg _v8ojIZjJEfG1yMYthsCogg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_v8nVAJjJEfG1yMYthsCogg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_v8nVAZjJEfG1yMYthsCogg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_v8ojIZjJEfG1yMYthsCogg" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_v8lf0JjJEfG1yMYthsCogg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_E1NUgJjKEfG1yMYthsCogg" name="view">
+      <packagedElement xmi:type="uml:Class" xmi:id="_--okgId3EfG4a5Y3TUBUnQ" name="ManagerDashboard">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_e3LS4ogGEfG3oONWbZfMCQ" name="vieworder" type="_OVtrsIgGEfG3oONWbZfMCQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_e3LS44gGEfG3oONWbZfMCQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_e3LS5IgGEfG3oONWbZfMCQ" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_unSg0pjJEfG1yMYthsCogg" name="inventory" type="_LUb5wIgLEfG4Ha8Qu-FK5w" association="_unRSsJjJEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_vML9oZjJEfG1yMYthsCogg" name="viewmanagerorder" type="_OVtrsIgGEfG3oONWbZfMCQ" association="_vMKvgJjJEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_v8n8EJjJEfG1yMYthsCogg" name="manageuserscreen" type="_iOp-8JjDEfG1yMYthsCogg" association="_v8lf0JjJEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_cDCbIJjMEfGeD7gX9bz2Yw" name="reguserscreen" type="_tXpFkJjDEfG1yMYthsCogg" association="_cC-wwJjMEfGeD7gX9bz2Yw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_kc7eQpjMEfGeD7gX9bz2Yw" name="groceryadder" type="_irrkEJjBEfG1yMYthsCogg" association="_kc63MJjMEfGeD7gX9bz2Yw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Lz4SopjREfGwG6bGGJAWvA" name="editorder" type="_gs7eIIgHEfG3oONWbZfMCQ" association="_Lz3EgJjREfGwG6bGGJAWvA"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_AQF6YJlVEfGXHtvTctgT2Q" name="showsalessummary" type="_HSOokIgLEfG4Ha8Qu-FK5w" association="_AQBB4JlVEfGXHtvTctgT2Q"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_8Q9m4IeDEfGdmfFC2bRRQw" name="showViewManagerOrders"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_OcIHoIgEEfG3oONWbZfMCQ" name="showHomePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_XRdwoIgEEfG3oONWbZfMCQ" name="showViewOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_aSyMkIgEEfG3oONWbZfMCQ" name="showEditOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qfCLoJjBEfG1yMYthsCogg" name="showSalesSummary"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_w1sywJjBEfG1yMYthsCogg" name="showInventoryScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_yazvYJjBEfG1yMYthsCogg" name="showGroceryItems"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_0V0DgJjBEfG1yMYthsCogg" name="showManageUserScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_2saugJjBEfG1yMYthsCogg" name="showRegUserScreen"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_HSOokIgLEfG4Ha8Qu-FK5w" name="showSalesSummary">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_HSOokYgLEfG4Ha8Qu-FK5w" name="manageitemscreen" type="_IxJxAIeEEfGdmfFC2bRRQw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_HSOokogLEfG4Ha8Qu-FK5w" name="vieworder" type="_OVtrsIgGEfG3oONWbZfMCQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HSOok4gLEfG4Ha8Qu-FK5w"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HSOolIgLEfG4Ha8Qu-FK5w" value="1"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOolYgLEfG4Ha8Qu-FK5w" name="ManageItem"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOologLEfG4Ha8Qu-FK5w" name="CreateSidePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOol4gLEfG4Ha8Qu-FK5w" name="CreateContentPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOomIgLEfG4Ha8Qu-FK5w" name="showHomePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOomYgLEfG4Ha8Qu-FK5w" name="showViewOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HSOomogLEfG4Ha8Qu-FK5w" name="showEditOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_u7JVIJjCEfG1yMYthsCogg" name="DateOnly"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_zxxs4JjCEfG1yMYthsCogg" name="FillTrendChart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_1LbAYJjCEfG1yMYthsCogg" name="FillCategoryChart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_4rPWMJjCEfG1yMYthsCogg" name="FillTopProducts"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_6QcZcJjCEfG1yMYthsCogg" name="FillStaffTable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_7xpGcJjCEfG1yMYthsCogg" name="exportCSV"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_LUb5wIgLEfG4Ha8Qu-FK5w" name="Inventory">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_LUb5wYgLEfG4Ha8Qu-FK5w" name="manageitemscreen" type="_IxJxAIeEEfGdmfFC2bRRQw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_LUb5wogLEfG4Ha8Qu-FK5w" name="vieworder" type="_OVtrsIgGEfG3oONWbZfMCQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LUb5w4gLEfG4Ha8Qu-FK5w"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LUb5xIgLEfG4Ha8Qu-FK5w" value="1"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5xYgLEfG4Ha8Qu-FK5w" name="ManageItem"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5xogLEfG4Ha8Qu-FK5w" name="CreateSidePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5x4gLEfG4Ha8Qu-FK5w" name="CreateContentPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5yIgLEfG4Ha8Qu-FK5w" name="showHomePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5yYgLEfG4Ha8Qu-FK5w" name="showViewOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LUb5yogLEfG4Ha8Qu-FK5w" name="showEditOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_DVYksJjDEfG1yMYthsCogg" name="refresh"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_GXAioJjDEfG1yMYthsCogg" name="makeStatusRenderer"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_OVtrsIgGEfG3oONWbZfMCQ" name="ViewManagerOrder">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_OVtrsYgGEfG3oONWbZfMCQ" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gGflsIgGEfG3oONWbZfMCQ" name="showDetailsFor"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_jNQiUIgGEfG3oONWbZfMCQ" name="applyFilters"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_y-yhYIgGEfG3oONWbZfMCQ" name="deleteSelectedOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_VSbOgJjCEfG1yMYthsCogg" name="readDate">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_VSbOgZjCEfG1yMYthsCogg" name="text">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_VSbOgpjCEfG1yMYthsCogg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_YFw40JjCEfG1yMYthsCogg" name="showError"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_cv00MJjCEfG1yMYthsCogg" name="deleteSelectedOrder"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_iOp-8JjDEfG1yMYthsCogg" name="manageUserScreen">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_iOp-8ZjDEfG1yMYthsCogg" name="manageitemscreen" type="_IxJxAIeEEfGdmfFC2bRRQw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_iOp-8pjDEfG1yMYthsCogg" name="vieworder" type="_OVtrsIgGEfG3oONWbZfMCQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iOp-85jDEfG1yMYthsCogg"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iOp-9JjDEfG1yMYthsCogg" value="1"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-9ZjDEfG1yMYthsCogg" name="ManageItem"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-9pjDEfG1yMYthsCogg" name="CreateSidePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-95jDEfG1yMYthsCogg" name="CreateContentPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp--JjDEfG1yMYthsCogg" name="showHomePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp--ZjDEfG1yMYthsCogg" name="showViewOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp--pjDEfG1yMYthsCogg" name="showEditOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp--5jDEfG1yMYthsCogg" name="readform"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-_JjDEfG1yMYthsCogg" name="refreshTable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-_ZjDEfG1yMYthsCogg" name="refreshCategory"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-_pjDEfG1yMYthsCogg" name="setImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp-_5jDEfG1yMYthsCogg" name="loadImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp_AJjDEfG1yMYthsCogg" name="showError"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iOp_AZjDEfG1yMYthsCogg" name="showInfo"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_mxFoUJjDEfG1yMYthsCogg" name="refresh"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_nhACUJjDEfG1yMYthsCogg" name="showError"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_irrkEJjBEfG1yMYthsCogg" name="GroceryAdder">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_irrkEZjBEfG1yMYthsCogg" name="manageitemscreen" type="_IxJxAIeEEfGdmfFC2bRRQw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_irrkEpjBEfG1yMYthsCogg" name="vieworder" type="_OVtrsIgGEfG3oONWbZfMCQ">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_irrkE5jBEfG1yMYthsCogg"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_irrkFJjBEfG1yMYthsCogg" value="1"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkFZjBEfG1yMYthsCogg" name="ManageItem"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkFpjBEfG1yMYthsCogg" name="CreateSidePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkF5jBEfG1yMYthsCogg" name="CreateContentPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkGJjBEfG1yMYthsCogg" name="showHomePanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkGZjBEfG1yMYthsCogg" name="showViewOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_irrkGpjBEfG1yMYthsCogg" name="showEditOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_PuE_sJjDEfG1yMYthsCogg" name="readform"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_YaDRUJjDEfG1yMYthsCogg" name="refreshTable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Z8cRIJjDEfG1yMYthsCogg" name="refreshCategory"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_bd4OsJjDEfG1yMYthsCogg" name="setImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_c08IQJjDEfG1yMYthsCogg" name="loadImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_dxi6cJjDEfG1yMYthsCogg" name="showError"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_fEuZkJjDEfG1yMYthsCogg" name="showInfo"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_tXpFkJjDEfG1yMYthsCogg" name="RegUserScreen">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_tXpFkZjDEfG1yMYthsCogg" name="registerUser"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="__U4HMJjDEfG1yMYthsCogg" name="registerUser"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_d59B0Ji-EfG1yMYthsCogg" name="ViewMemberScreen">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_d59B0Zi-EfG1yMYthsCogg" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ite8sJjBEfG1yMYthsCogg" name="refresh"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_gs7eIIgHEfG3oONWbZfMCQ" name="EditOrder">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eIYgHEfG3oONWbZfMCQ" name="buildTable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eIogHEfG3oONWbZfMCQ" name="buildTopPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eI4gHEfG3oONWbZfMCQ" name="buildbottomPanel"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eJIgHEfG3oONWbZfMCQ" name="AddOrderItem"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eJYgHEfG3oONWbZfMCQ" name="FindRowForItems"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eJogHEfG3oONWbZfMCQ" name="EditSelectedLine "/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eJ4gHEfG3oONWbZfMCQ" name="deleteSelectedLine"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eKIgHEfG3oONWbZfMCQ" name="saveOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gs7eKYgHEfG3oONWbZfMCQ" name="recalcTotal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQdHoJjCEfG1yMYthsCogg" name="memberIdonSale"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQe80JjCEfG1yMYthsCogg" name="avaliable">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qQe80ZjCEfG1yMYthsCogg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qQe80pjCEfG1yMYthsCogg" name="itemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQgK8JjCEfG1yMYthsCogg" name="ClearCart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQhZEJjCEfG1yMYthsCogg" name="name"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQinMJjCEfG1yMYthsCogg" name="showError"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQj1UJjCEfG1yMYthsCogg" name="addToCart">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qQj1UZjCEfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQlqgJjCEfG1yMYthsCogg" name="EditSelectedLine"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQm4oJjCEfG1yMYthsCogg" name="loadImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQqjAJjCEfG1yMYthsCogg" name="makeProductCards">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qQqjAZjCEfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQsYMJjCEfG1yMYthsCogg" name="populateProductCards"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQtmUJjCEfG1yMYthsCogg" name="FindRowforItems">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qQtmUZjCEfG1yMYthsCogg" name="itemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQwCkJjCEfG1yMYthsCogg" name="getDiscount"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQx3wJjCEfG1yMYthsCogg" name="loadOrdersIntoCart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQzs8JjCEfG1yMYthsCogg" name="recalTotal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qQ07EJjCEfG1yMYthsCogg" name="DeleteSelectedLine"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cety4Ji-EfG1yMYthsCogg" name="EditOrder">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_cety4Zi-EfG1yMYthsCogg" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_z5GkQJi_EfG1yMYthsCogg" name="loadOrdersIntoCart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_5xX_MJi_EfG1yMYthsCogg" name="name"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_AK8JUJjAEfG1yMYthsCogg" name="populateProductCards"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_B5-eAJjAEfG1yMYthsCogg" name="makeProductCards">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_B5-eAZjAEfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_DVjrMJjAEfG1yMYthsCogg" name="loadImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_G8_E4JjAEfG1yMYthsCogg" name="addToCart">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_G8_E4ZjAEfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ivkc0JjAEfG1yMYthsCogg" name="avaliable">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Ivkc0ZjAEfG1yMYthsCogg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_OefugJjAEfG1yMYthsCogg" name="itemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_RjV_kJjAEfG1yMYthsCogg" name="FindRowforItems">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_RjV_kpjAEfG1yMYthsCogg" name="itemName">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Ws9kwJjAEfG1yMYthsCogg" name="EditSelectedLine"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_fvBbIJjAEfG1yMYthsCogg" name="DeleteSelectedLine"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iU9ioJjAEfG1yMYthsCogg" name="ClearCart"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_j4-TEJjAEfG1yMYthsCogg" name="saveOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_mIllQJjAEfG1yMYthsCogg" name="recalTotal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_ncWTMJjAEfG1yMYthsCogg" name="memberIdonSale"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_suMnUJjAEfG1yMYthsCogg" name="getDiscount"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_ta25AJjAEfG1yMYthsCogg" name="showError"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_8ierIId3EfG4a5Y3TUBUnQ" name="RegUserScreen">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_6n7H4IgEEfG3oONWbZfMCQ" name="registerUser"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_evBooJi-EfG1yMYthsCogg" name="RegNewMember">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_evBooZi-EfG1yMYthsCogg" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Jw46cJjBEfG1yMYthsCogg" name="addHint"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LdWcQJjBEfG1yMYthsCogg" name="readFile"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_MiWVcJjBEfG1yMYthsCogg" name="resetHint"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_PzjngJjBEfG1yMYthsCogg" name="showError"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cBhgkJi-EfG1yMYthsCogg" name="ViewMyProfile">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_cBhgkZi-EfG1yMYthsCogg" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_zMVIYJjAEfG1yMYthsCogg" name="applyFilter"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_1KZXkJjAEfG1yMYthsCogg" name="refresh"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_3yDWUJjAEfG1yMYthsCogg" name="parseOrderDate"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_5-W10JjAEfG1yMYthsCogg" name="exportCSV"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_7a3i0Id3EfG4a5Y3TUBUnQ" name="LoginScreen">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_qo5DgJjHEfG1yMYthsCogg" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_qo2nQJjHEfG1yMYthsCogg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_QpPYspjJEfG1yMYthsCogg" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_QpOKkJjJEfG1yMYthsCogg"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_1dV5YIgEEfG3oONWbZfMCQ" name="LoginUser"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_dHjUgJi-EfG1yMYthsCogg" name="ViewStaffOrders">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_dHjUgZi-EfG1yMYthsCogg" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_kBYdoJi_EfG1yMYthsCogg" name="refreshTable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_lSe5IJi_EfG1yMYthsCogg" name="showDetailsFor"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_msAQ0Ji_EfG1yMYthsCogg" name="readDate">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qT1TIJi_EfG1yMYthsCogg" name="text">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_sg_HMJi_EfG1yMYthsCogg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_uE2tsJi_EfG1yMYthsCogg" name="showError"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_IxJxAIeEEfGdmfFC2bRRQw" name="StaffOrderScreen">
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_IxJxAYeEEfGdmfFC2bRRQw" name="ManageItemScreen"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_zT0iYJi-EfG1yMYthsCogg" name="populateProductCards"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_1aukgJi-EfG1yMYthsCogg" name="makeProductCards">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_8tFX0Ji-EfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_C_bfoJi_EfG1yMYthsCogg" name="addToCart">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_C_bfoZi_EfG1yMYthsCogg" name="Grocery" type="_0_s1MIeCEfGdmfFC2bRRQw"/>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_IenFIJi_EfG1yMYthsCogg" name="saveOrder"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_MpE6cJi_EfG1yMYthsCogg" name="recalTotal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_TRR9gJi_EfG1yMYthsCogg" name="maxPointsSpendable"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_W7dJMJi_EfG1yMYthsCogg" name="getPointDiscount"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_ZAMoIJi_EfG1yMYthsCogg" name="getDiscount"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_avgCkJi_EfG1yMYthsCogg" name="loadImage"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_e8N6oJi_EfG1yMYthsCogg" name="showError"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_PCCm0JjIEfG1yMYthsCogg" name="registerUser"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_cC-wwJjMEfGeD7gX9bz2Yw" memberEnd="_cDCbIJjMEfGeD7gX9bz2Yw _cDDCMpjMEfGeD7gX9bz2Yw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cDAl8JjMEfGeD7gX9bz2Yw" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cDAl8ZjMEfGeD7gX9bz2Yw" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_cDDCMpjMEfGeD7gX9bz2Yw" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_cC-wwJjMEfGeD7gX9bz2Yw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_kc63MJjMEfGeD7gX9bz2Yw" memberEnd="_kc7eQpjMEfGeD7gX9bz2Yw _kc8FUZjMEfGeD7gX9bz2Yw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kc7eQJjMEfGeD7gX9bz2Yw" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kc7eQZjMEfGeD7gX9bz2Yw" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_kc8FUZjMEfGeD7gX9bz2Yw" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_kc63MJjMEfGeD7gX9bz2Yw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_Hj2ksJjNEfGeD7gX9bz2Yw" memberEnd="_Hj3y0pjNEfGeD7gX9bz2Yw _Hj4Z4pjNEfGeD7gX9bz2Yw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Hj3y0JjNEfGeD7gX9bz2Yw" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Hj3y0ZjNEfGeD7gX9bz2Yw" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Hj4Z4pjNEfGeD7gX9bz2Yw" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_Hj2ksJjNEfGeD7gX9bz2Yw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mFbQoJjNEfGeD7gX9bz2Yw" visibility="package" memberEnd="_mFdF0JjNEfGeD7gX9bz2Yw _mFdF05jNEfGeD7gX9bz2Yw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_mFcewJjNEfGeD7gX9bz2Yw" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_mFcewZjNEfGeD7gX9bz2Yw" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_mFdF05jNEfGeD7gX9bz2Yw" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_mFbQoJjNEfGeD7gX9bz2Yw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ZOghMJjQEfGwG6bGGJAWvA" memberEnd="_ZOiWYZjQEfGwG6bGGJAWvA _ZOmn0JjQEfGwG6bGGJAWvA">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZOhvUJjQEfGwG6bGGJAWvA" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZOiWYJjQEfGwG6bGGJAWvA" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_ZOmn0JjQEfGwG6bGGJAWvA" name="staffdashboard" type="_-imIwId3EfG4a5Y3TUBUnQ" association="_ZOghMJjQEfGwG6bGGJAWvA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_Lz3EgJjREfGwG6bGGJAWvA" memberEnd="_Lz4SopjREfGwG6bGGJAWvA _Lz4SpZjREfGwG6bGGJAWvA">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Lz4SoJjREfGwG6bGGJAWvA" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Lz4SoZjREfGwG6bGGJAWvA" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Lz4SpZjREfGwG6bGGJAWvA" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_Lz3EgJjREfGwG6bGGJAWvA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_H-MlEJjSEfGwG6bGGJAWvA" memberEnd="_H-NMIpjSEfGwG6bGGJAWvA _H-NzMpjSEfGwG6bGGJAWvA">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_H-NMIJjSEfGwG6bGGJAWvA" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_H-NMIZjSEfGwG6bGGJAWvA" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_H-NzMpjSEfGwG6bGGJAWvA" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_H-MlEJjSEfGwG6bGGJAWvA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_UqZx8JjSEfGwG6bGGJAWvA" memberEnd="_UqaZApjSEfGwG6bGGJAWvA _UqbAEpjSEfGwG6bGGJAWvA">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UqaZAJjSEfGwG6bGGJAWvA" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UqaZAZjSEfGwG6bGGJAWvA" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UqbAEpjSEfGwG6bGGJAWvA" name="mainframe" type="_8LL3YId1EfG4a5Y3TUBUnQ" association="_UqZx8JjSEfGwG6bGGJAWvA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_AQBB4JlVEfGXHtvTctgT2Q" memberEnd="_AQF6YJlVEfGXHtvTctgT2Q _AQHIgJlVEfGXHtvTctgT2Q">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AQFTUJlVEfGXHtvTctgT2Q" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AQFTUZlVEfGXHtvTctgT2Q" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_AQHIgJlVEfGXHtvTctgT2Q" name="managerdashboard" type="_--okgId3EfG4a5Y3TUBUnQ" association="_AQBB4JlVEfGXHtvTctgT2Q"/>
+    </packagedElement>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_tn6ygIeGEfGswvPrs11m2Q">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_tn8nsIeGEfGswvPrs11m2Q" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/JAVA/1#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://Papyrus_JAVA_PROFILES/java.profile.uml#_6TYLMN0yEd6P1qtlpBOZyg"/>
+    </profileApplication>
+  </uml:Model>
+  <java:JavaProperty xmi:id="_7PjF0IeGEfGswvPrs11m2Q" base_Property="_UbFzIIeFEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_8LNc0IeGEfGswvPrs11m2Q" base_Property="_dcMAMIeFEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_8yvW4IeGEfGswvPrs11m2Q" base_Property="_e64y0IeFEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_9ltr8IeGEfGswvPrs11m2Q" base_Property="_k_wfUIeFEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_-KDIEIeGEfGswvPrs11m2Q" base_Property="_1WHpwIeFEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_-rfBMIeGEfGswvPrs11m2Q" base_Operation="_8Q9m4IeDEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_AAkk0IeHEfGswvPrs11m2Q" base_Operation="_ohImQIeDEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_AjzNsIeHEfGswvPrs11m2Q" base_Operation="_dUV9sIeDEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_BHkpIIeHEfGswvPrs11m2Q" base_Operation="_dOnJIIeDEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_B4DD0IeHEfGswvPrs11m2Q" base_Operation="_a80FoIeDEfGdmfFC2bRRQw"/>
+  <java:JavaMethod xmi:id="_CoELgIeHEfGswvPrs11m2Q" base_Operation="_TPB6kIeDEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_DMnDAIeHEfGswvPrs11m2Q" base_Property="_-1I8MId1EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_D44TIIeHEfGswvPrs11m2Q" base_Classifier="_8LL3YId1EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_Ei1PEIeHEfGswvPrs11m2Q" base_Classifier="_-imIwId3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_FiLzQIeHEfGswvPrs11m2Q" base_Classifier="_--okgId3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_GJPMMIeHEfGswvPrs11m2Q" base_Classifier="_IxJxAIeEEfGdmfFC2bRRQw"/>
+  <java:JavaClass xmi:id="_HmemQIeHEfGswvPrs11m2Q" base_Classifier="_7a3i0Id3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_INeU0IeHEfGswvPrs11m2Q" base_Classifier="_8ierIId3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_I6vDcIeHEfGswvPrs11m2Q" base_Classifier="_tr8KIId2EfG4a5Y3TUBUnQ"/>
+  <java:JavaProperty xmi:id="_JnbKUIeHEfGswvPrs11m2Q" base_Property="_ww56gId3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_Kd108IeHEfGswvPrs11m2Q" base_Classifier="_LY7XcId3EfG4a5Y3TUBUnQ"/>
+  <java:JavaClass xmi:id="_LPG50IeHEfGswvPrs11m2Q" base_Classifier="_yNHY0IeCEfGdmfFC2bRRQw"/>
+  <java:JavaClass xmi:id="_Lw-30IeHEfGswvPrs11m2Q" base_Classifier="_0_s1MIeCEfGdmfFC2bRRQw"/>
+  <java:JavaClass xmi:id="_S3r0wIeHEfGswvPrs11m2Q" base_Classifier="_vweXQIeCEfGdmfFC2bRRQw"/>
+  <java:JavaProperty xmi:id="_WnP2wIeHEfGswvPrs11m2Q" base_Property="_WnLlUIeHEfGswvPrs11m2Q"/>
+  <java:JavaProperty xmi:id="_agEicIeHEfGswvPrs11m2Q" base_Property="_agCGMIeHEfGswvPrs11m2Q"/>
+  <java:JavaProperty xmi:id="_zYmiQIeHEfGswvPrs11m2Q" base_Property="_zYkGAIeHEfGswvPrs11m2Q"/>
+  <java:JavaProperty xmi:id="_6LAqMIeHEfGswvPrs11m2Q" base_Property="_6K25MIeHEfGswvPrs11m2Q"/>
+  <java:JavaProperty xmi:id="_-vds0IeHEfGswvPrs11m2Q" base_Property="_-vaCcIeHEfGswvPrs11m2Q"/>
+  <java:JavaMethod xmi:id="_nI0AEIeREfGCuM9r7P0o-Q" base_Operation="_gf8OoIeREfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_6tT6cIeREfGCuM9r7P0o-Q" base_Operation="_6tJiYIeREfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_JSO8cIeSEfGCuM9r7P0o-Q" base_Operation="_JSKrAIeSEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_asPVMIeSEfGCuM9r7P0o-Q" base_Operation="_asLq0IeSEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_oW68gIeSEfGCuM9r7P0o-Q" base_Operation="_oW2rEIeSEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_6zbUEIeSEfGCuM9r7P0o-Q" base_Operation="_3XkRMIeSEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_mCLdQIeTEfGCuM9r7P0o-Q" base_Operation="_mCJBAIeTEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_Dgjm0IeUEfGCuM9r7P0o-Q" base_Operation="_DghKkIeUEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_Irk6MIeUEfGCuM9r7P0o-Q" base_Operation="_Irid8IeUEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_SPti4oeUEfGCuM9r7P0o-Q" base_Operation="_SPrtsIeUEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_xPU1sIeUEfGCuM9r7P0o-Q" base_Operation="_xPRLUIeUEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_4h5rcoeUEfGCuM9r7P0o-Q" base_Operation="_4h2oIIeUEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_Ot4lcoeVEfGCuM9r7P0o-Q" base_Operation="_Ot2JMIeVEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_P2WpYIeVEfGCuM9r7P0o-Q" base_Operation="_P2TmEIeVEfGCuM9r7P0o-Q"/>
+  <java:JavaMethod xmi:id="_04Ab4If9EfG3oONWbZfMCQ" base_Operation="_035HIIf9EfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_JuVxkIf-EfG3oONWbZfMCQ" base_Operation="_z_rFsIf9EfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_dwn0IIf-EfG3oONWbZfMCQ" base_Operation="_dweDIIf-EfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_CtdTUIf_EfG3oONWbZfMCQ" base_Property="_CtRGEYf_EfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_CtehcIf_EfG3oONWbZfMCQ" base_Property="_CtRGE4f_EfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_CtfvkIf_EfG3oONWbZfMCQ" base_Property="_CtRGFIf_EfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_CtfvkYf_EfG3oONWbZfMCQ" base_Property="_CtRGEof_EfG3oONWbZfMCQ"/>
+  <java:JavaClass xmi:id="_CtgWoIf_EfG3oONWbZfMCQ" base_Classifier="_CtRGEIf_EfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_Y21v0IgAEfG3oONWbZfMCQ" base_Operation="_Y2yFcIgAEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gaMzkIgAEfG3oONWbZfMCQ" base_Operation="_gaGs8IgAEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_ro2dUogAEfG3oONWbZfMCQ" base_Operation="_royy8IgAEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_tVkd0IgAEfG3oONWbZfMCQ" base_Operation="_tVeXMIgAEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_BRvRUIgBEfG3oONWbZfMCQ" base_Operation="_BRojoIgBEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_Lw9pQIgBEfG3oONWbZfMCQ" base_Operation="_Lw0fUIgBEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_RR47MIgBEfG3oONWbZfMCQ" base_Operation="_RR0CsIgBEfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_5gvkwIgBEfG3oONWbZfMCQ" base_Property="_5gqFMIgBEfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_8cqjUIgBEfG3oONWbZfMCQ" base_Property="_8clq0IgBEfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="__QWL4IgBEfG3oONWbZfMCQ" base_Property="__QShgIgBEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_RnKyMIgCEfG3oONWbZfMCQ" base_Operation="_QaCQsIgCEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_bJCxEIgCEfG3oONWbZfMCQ" base_Operation="_bI9RgIgCEfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_zf8DcIgCEfG3oONWbZfMCQ" base_Property="_zf1VwIgCEfG3oONWbZfMCQ"/>
+  <java:JavaProperty xmi:id="_0GiwcIgCEfG3oONWbZfMCQ" base_Property="_0Gcp0IgCEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_RU8kUIgDEfG3oONWbZfMCQ" base_Operation="_RU4S4IgDEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_OcJ80ogEEfG3oONWbZfMCQ" base_Operation="_OcIHoIgEEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_XRgz8IgEEfG3oONWbZfMCQ" base_Operation="_XRdwoIgEEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_aS1P4IgEEfG3oONWbZfMCQ" base_Operation="_aSyMkIgEEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_1dXukIgEEfG3oONWbZfMCQ" base_Operation="_1dV5YIgEEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_6n8WAogEEfG3oONWbZfMCQ" base_Operation="_6n7H4IgEEfG3oONWbZfMCQ"/>
+  <java:JavaClass xmi:id="_OVu54ogGEfG3oONWbZfMCQ" base_Classifier="_OVtrsIgGEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gGiB8IgGEfG3oONWbZfMCQ" base_Operation="_gGflsIgGEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_jNS-kIgGEfG3oONWbZfMCQ" base_Operation="_jNQiUIgGEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_y-09oIgGEfG3oONWbZfMCQ" base_Operation="_y-yhYIgGEfG3oONWbZfMCQ"/>
+  <java:JavaClass xmi:id="_gs9TWogHEfG3oONWbZfMCQ" base_Classifier="_gs7eIIgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs96YIgHEfG3oONWbZfMCQ" base_Operation="_gs7eJIgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs-hcIgHEfG3oONWbZfMCQ" base_Operation="_gs7eI4gHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs-hcYgHEfG3oONWbZfMCQ" base_Operation="_gs7eKYgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs-hcogHEfG3oONWbZfMCQ" base_Operation="_gs7eJ4gHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs_IgIgHEfG3oONWbZfMCQ" base_Operation="_gs7eKIgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs_IgYgHEfG3oONWbZfMCQ" base_Operation="_gs7eJogHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs_IgogHEfG3oONWbZfMCQ" base_Operation="_gs7eJYgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs_vkIgHEfG3oONWbZfMCQ" base_Operation="_gs7eIYgHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_gs_vkYgHEfG3oONWbZfMCQ" base_Operation="_gs7eIogHEfG3oONWbZfMCQ"/>
+  <java:JavaMethod xmi:id="_HSV9UIgLEfG4Ha8Qu-FK5w" base_Operation="_HSOol4gLEfG4Ha8Qu-FK5w"/>
+  <java:JavaClass xmi:id="_HSWkYIgLEfG4Ha8Qu-FK5w" base_Classifier="_HSOokIgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_HSXLcIgLEfG4Ha8Qu-FK5w" base_Operation="_HSOolYgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_HSXygIgLEfG4Ha8Qu-FK5w" base_Operation="_HSOomogLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_HSZAoIgLEfG4Ha8Qu-FK5w" base_Operation="_HSOomIgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_HSZAoYgLEfG4Ha8Qu-FK5w" base_Operation="_HSOologLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_HSZnsIgLEfG4Ha8Qu-FK5w" base_Operation="_HSOomYgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUe9EIgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5yIgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUgLMIgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5yogLEfG4Ha8Qu-FK5w"/>
+  <java:JavaClass xmi:id="_LUgyQIgLEfG4Ha8Qu-FK5w" base_Classifier="_LUb5wIgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUgyQYgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5xYgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUhZUIgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5xogLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUiAYIgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5x4gLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_LUiAYYgLEfG4Ha8Qu-FK5w" base_Operation="_LUb5yYgLEfG4Ha8Qu-FK5w"/>
+  <java:JavaMethod xmi:id="_XIso4picEfGbYvf5sY1HJg" base_Operation="_XIplkJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XMj1MJicEfGbYvf5sY1HJg" base_Operation="_XMgx4JicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XOJJkJicEfGbYvf5sY1HJg" base_Operation="_XOFfMJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XP75UpicEfGbYvf5sY1HJg" base_Operation="_XP3n4JicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XRpwkJicEfGbYvf5sY1HJg" base_Operation="_XRmGMJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XTXn0picEfGbYvf5sY1HJg" base_Operation="_XTT9cJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_XUvg0JicEfGbYvf5sY1HJg" base_Operation="_XUr2cJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_lBF8EZicEfGbYvf5sY1HJg" base_Operation="_lBAcgJicEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_V4XM8JidEfGbYvf5sY1HJg" base_Operation="_V4S7gJidEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_yvkBwJidEfGbYvf5sY1HJg" base_Operation="_yvgXYJidEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_5yOzQpidEfGbYvf5sY1HJg" base_Operation="_5yLv8JidEfGbYvf5sY1HJg"/>
+  <java:JavaMethod xmi:id="_lu6qYJinEfGY-PEcUFv-Mw" base_Operation="_luz8sJinEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_EKk7kJioEfGY-PEcUFv-Mw" base_Operation="_EKe08JioEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_KUeckJipEfGY-PEcUFv-Mw" base_Operation="_KUY9AJipEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_aXEWcJipEfGY-PEcUFv-Mw" base_Operation="_aW-24JipEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_hgugwJipEfGY-PEcUFv-Mw" base_Operation="_hgpBMJipEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_jKvykJipEfGY-PEcUFv-Mw" base_Operation="_jKpE4JipEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_vt6YMJipEfGY-PEcUFv-Mw" base_Operation="_vt2GwJipEfGY-PEcUFv-Mw"/>
+  <java:JavaMethod xmi:id="_Dk9n4Ji6EfG1yMYthsCogg" base_Operation="_Dkl0cJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_jtxXYJi6EfG1yMYthsCogg" base_Property="_jtuUEJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_mUvZoJi6EfG1yMYthsCogg" base_Property="_mUrIMJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_mgxDcpi6EfG1yMYthsCogg" base_Property="_mgunMJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_mk7xwJi6EfG1yMYthsCogg" base_Property="_mk4ucJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_mmpB8Ji6EfG1yMYthsCogg" base_Property="_mmlXkJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_qX3Q0Ji6EfG1yMYthsCogg" base_Property="_qX0NgJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_savHgJi6EfG1yMYthsCogg" base_Property="_sardIJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_8x_p0Ji6EfG1yMYthsCogg" base_Property="_8x8mgJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="__GxI0pi6EfG1yMYthsCogg" base_Property="__GuFgJi6EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_K-b6YJi7EfG1yMYthsCogg" base_Property="_K-Y3EJi7EfG1yMYthsCogg"/>
+  <java:JavaProperty xmi:id="_RqmQYJi7EfG1yMYthsCogg" base_Property="_RqimAJi7EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_1SwboJi7EfG1yMYthsCogg" base_Operation="_1SrjIJi7EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_7xojkJi7EfG1yMYthsCogg" base_Operation="_7xk5MJi7EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_-qUn8Ji7EfG1yMYthsCogg" base_Operation="_-qPIYJi7EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Ae15kJi8EfG1yMYthsCogg" base_Operation="_AevL4Ji8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_JtDVkJi8EfG1yMYthsCogg" base_Operation="_Js92AJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_MWy_AJi8EfG1yMYthsCogg" base_Operation="_MWutkJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_OR4yspi8EfG1yMYthsCogg" base_Operation="_OR0hQJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_RlKhUJi8EfG1yMYthsCogg" base_Operation="_RlFBwJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_VUPbIJi8EfG1yMYthsCogg" base_Operation="_VULJsJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_XR2XUJi8EfG1yMYthsCogg" base_Operation="_XRyF4Ji8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_77vsYJi8EfG1yMYthsCogg" base_Operation="_77o-sJi8EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Ea_wopi9EfG1yMYthsCogg" base_Operation="_Ea64IJi9EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Ke5z0Ji9EfG1yMYthsCogg" base_Operation="_Ke0UQJi9EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_CGor4Ji-EfG1yMYthsCogg" base_Operation="_CGkacJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ENEM4Ji-EfG1yMYthsCogg" base_Operation="_EM_UYJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_GZ_-gJi-EfG1yMYthsCogg" base_Operation="_GZ8UIJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_L2uF4Ji-EfG1yMYthsCogg" base_Operation="_L2rCkJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_L8syEJi-EfG1yMYthsCogg" base_Operation="_L8pHsJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_L-IVcJi-EfG1yMYthsCogg" base_Operation="_L-F5MJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_L_ckEpi-EfG1yMYthsCogg" base_Operation="_L_au4Ji-EfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_cBjVwJi-EfG1yMYthsCogg" base_Classifier="_cBhgkJi-EfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_cevoEJi-EfG1yMYthsCogg" base_Classifier="_cety4Ji-EfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_dHlwwJi-EfG1yMYthsCogg" base_Classifier="_dHjUgJi-EfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_d5-3AJi-EfG1yMYthsCogg" base_Classifier="_d59B0Ji-EfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_evDd0Ji-EfG1yMYthsCogg" base_Classifier="_evBooJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_zT4MwJi-EfG1yMYthsCogg" base_Operation="_zT0iYJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_1axn0Ji-EfG1yMYthsCogg" base_Operation="_1aukgJi-EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_C_ei8pi_EfG1yMYthsCogg" base_Operation="_C_bfoJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_IeqIcJi_EfG1yMYthsCogg" base_Operation="_IenFIJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_MpH9wJi_EfG1yMYthsCogg" base_Operation="_MpE6cJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_TRVn4Ji_EfG1yMYthsCogg" base_Operation="_TRR9gJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_W7haoJi_EfG1yMYthsCogg" base_Operation="_W7dJMJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ZAPrcJi_EfG1yMYthsCogg" base_Operation="_ZAMoIJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_avjs8Ji_EfG1yMYthsCogg" base_Operation="_avgCkJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_e8SMEJi_EfG1yMYthsCogg" base_Operation="_e8N6oJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_kBcIAJi_EfG1yMYthsCogg" base_Operation="_kBYdoJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_lShVYJi_EfG1yMYthsCogg" base_Operation="_lSe5IJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_msDUIJi_EfG1yMYthsCogg" base_Operation="_msAQ0Ji_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_uE5J8pi_EfG1yMYthsCogg" base_Operation="_uE2tsJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_z5HyYpi_EfG1yMYthsCogg" base_Operation="_z5GkQJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_5xZ0Ypi_EfG1yMYthsCogg" base_Operation="_5xX_MJi_EfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ALAawJjAEfG1yMYthsCogg" base_Operation="_AK8JUJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_B6A6QJjAEfG1yMYthsCogg" base_Operation="_B5-eAJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_DVnVkJjAEfG1yMYthsCogg" base_Operation="_DVjrMJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_G9CvQJjAEfG1yMYthsCogg" base_Operation="_G8_E4JjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Ivm5EJjAEfG1yMYthsCogg" base_Operation="_Ivkc0JjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_RjYb0pjAEfG1yMYthsCogg" base_Operation="_RjV_kJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_WtABApjAEfG1yMYthsCogg" base_Operation="_Ws9kwJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_fvFFgJjAEfG1yMYthsCogg" base_Operation="_fvBbIJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iVBNAJjAEfG1yMYthsCogg" base_Operation="_iU9ioJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_j5B9cJjAEfG1yMYthsCogg" base_Operation="_j4-TEJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_mIp2sJjAEfG1yMYthsCogg" base_Operation="_mIllQJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ncakoJjAEfG1yMYthsCogg" base_Operation="_ncWTMJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_suQRsJjAEfG1yMYthsCogg" base_Operation="_suMnUJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ta58UJjAEfG1yMYthsCogg" base_Operation="_ta25AJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_zMXkoJjAEfG1yMYthsCogg" base_Operation="_zMVIYJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_1Kbz0JjAEfG1yMYthsCogg" base_Operation="_1KZXkJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_3yGZoJjAEfG1yMYthsCogg" base_Operation="_3yDWUJjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_5-Z5IJjAEfG1yMYthsCogg" base_Operation="_5-W10JjAEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ItiAAJjBEfG1yMYthsCogg" base_Operation="_Ite8sJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Jw79wJjBEfG1yMYthsCogg" base_Operation="_Jw46cJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_LdYRcpjBEfG1yMYthsCogg" base_Operation="_LdWcQJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_MiYKopjBEfG1yMYthsCogg" base_Operation="_MiWVcJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_PzogAJjBEfG1yMYthsCogg" base_Operation="_PzjngJjBEfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_irtZUZjBEfG1yMYthsCogg" base_Classifier="_irrkEJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iruAUJjBEfG1yMYthsCogg" base_Operation="_irrkGZjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iruAUZjBEfG1yMYthsCogg" base_Operation="_irrkFpjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iruAUpjBEfG1yMYthsCogg" base_Operation="_irrkGJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_irvOcJjBEfG1yMYthsCogg" base_Operation="_irrkGpjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_irvOcZjBEfG1yMYthsCogg" base_Operation="_irrkF5jBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_irvOcpjBEfG1yMYthsCogg" base_Operation="_irrkFZjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qfF2AJjBEfG1yMYthsCogg" base_Operation="_qfCLoJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_w1wdIpjBEfG1yMYthsCogg" base_Operation="_w1sywJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_ya1kkpjBEfG1yMYthsCogg" base_Operation="_yazvYJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_0V2fwpjBEfG1yMYthsCogg" base_Operation="_0V0DgJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_2scjspjBEfG1yMYthsCogg" base_Operation="_2saugJjBEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_VSe44JjCEfG1yMYthsCogg" base_Operation="_VSbOgJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_YF2YYJjCEfG1yMYthsCogg" base_Operation="_YFw40JjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_cv3QcpjCEfG1yMYthsCogg" base_Operation="_cv00MJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ6aoJjCEfG1yMYthsCogg" base_Operation="_qQm4oJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ7BsJjCEfG1yMYthsCogg" base_Operation="_qQlqgJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ7BsZjCEfG1yMYthsCogg" base_Operation="_qQdHoJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ7BspjCEfG1yMYthsCogg" base_Operation="_qQ07EJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ7Bs5jCEfG1yMYthsCogg" base_Operation="_qQgK8JjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ7BtJjCEfG1yMYthsCogg" base_Operation="_qQsYMJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ8P0JjCEfG1yMYthsCogg" base_Operation="_qQhZEJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ8P0ZjCEfG1yMYthsCogg" base_Operation="_qQinMJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ824JjCEfG1yMYthsCogg" base_Operation="_qQqjAJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ824ZjCEfG1yMYthsCogg" base_Operation="_qQj1UJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ9d8JjCEfG1yMYthsCogg" base_Operation="_qQwCkJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ9d8ZjCEfG1yMYthsCogg" base_Operation="_qQzs8JjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ-FAJjCEfG1yMYthsCogg" base_Operation="_qQe80JjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ-FAZjCEfG1yMYthsCogg" base_Operation="_qQtmUJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_qQ-FApjCEfG1yMYthsCogg" base_Operation="_qQx3wJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_u7LxYpjCEfG1yMYthsCogg" base_Operation="_u7JVIJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_zx1XQJjCEfG1yMYthsCogg" base_Operation="_zxxs4JjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_1Lc1kpjCEfG1yMYthsCogg" base_Operation="_1LbAYJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_4rRycJjCEfG1yMYthsCogg" base_Operation="_4rPWMJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_6Qe1spjCEfG1yMYthsCogg" base_Operation="_6QcZcJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_7xrisJjCEfG1yMYthsCogg" base_Operation="_7xpGcJjCEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_DVcPEJjDEfG1yMYthsCogg" base_Operation="_DVYksJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_GXC-4pjDEfG1yMYthsCogg" base_Operation="_GXAioJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_PuHb8JjDEfG1yMYthsCogg" base_Operation="_PuE_sJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_YaGUopjDEfG1yMYthsCogg" base_Operation="_YaDRUJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_Z8etYJjDEfG1yMYthsCogg" base_Operation="_Z8cRIJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_bd6q8JjDEfG1yMYthsCogg" base_Operation="_bd4OsJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_c0_LkJjDEfG1yMYthsCogg" base_Operation="_c08IQJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_dxlWspjDEfG1yMYthsCogg" base_Operation="_dxi6cJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_fEw10JjDEfG1yMYthsCogg" base_Operation="_fEuZkJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOr0MpjDEfG1yMYthsCogg" base_Operation="_iOp-9pjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOtCQJjDEfG1yMYthsCogg" base_Operation="_iOp-9ZjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOtCQZjDEfG1yMYthsCogg" base_Operation="_iOp--5jDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOtCQpjDEfG1yMYthsCogg" base_Operation="_iOp-_pjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOtCQ5jDEfG1yMYthsCogg" base_Operation="_iOp_AJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOtCRJjDEfG1yMYthsCogg" base_Operation="_iOp_AZjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOu3cJjDEfG1yMYthsCogg" base_Operation="_iOp--pjDEfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_iOu3cZjDEfG1yMYthsCogg" base_Classifier="_iOp-8JjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOu3cpjDEfG1yMYthsCogg" base_Operation="_iOp-_JjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOu3c5jDEfG1yMYthsCogg" base_Operation="_iOp-_5jDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOvegJjDEfG1yMYthsCogg" base_Operation="_iOp--ZjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOvegZjDEfG1yMYthsCogg" base_Operation="_iOp--JjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOvegpjDEfG1yMYthsCogg" base_Operation="_iOp-95jDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_iOwFkJjDEfG1yMYthsCogg" base_Operation="_iOp-_ZjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_mxJSsJjDEfG1yMYthsCogg" base_Operation="_mxFoUJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_nhDssJjDEfG1yMYthsCogg" base_Operation="_nhACUJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_tXtXEpjDEfG1yMYthsCogg" base_Operation="_tXpFkZjDEfG1yMYthsCogg"/>
+  <java:JavaClass xmi:id="_tXt-EJjDEfG1yMYthsCogg" base_Classifier="_tXpFkJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="__U7xkpjDEfG1yMYthsCogg" base_Operation="__U4HMJjDEfG1yMYthsCogg"/>
+  <java:JavaMethod xmi:id="_PCEcApjIEfG1yMYthsCogg" base_Operation="_PCCm0JjIEfG1yMYthsCogg"/>
+</xmi:XMI>
